@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "name": "BINI Mikha Lim",
+  "description": "Follow BINI Mikha Lim across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_mikha",
+      "url": "https://x.com/bini_mikha"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "mikha.lim.3",
+      "url": "https://www.facebook.com/mikha.lim.3"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_mikha",
+      "url": "https://www.instagram.com/bini_mikha"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_mikha",
+      "url": "https://www.tiktok.com/@bini_mikha"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "330508768884ff78c43cd129a3f388e1",
+      "url": "https://weverse.io/bini/profile/330508768884ff78c43cd129a3f388e1"
+    }
+  ]
+}

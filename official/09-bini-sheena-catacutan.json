@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "name": "BINI Sheena Catacutan",
+  "description": "Follow BINI Sheena Catacutan across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_sheena",
+      "url": "https://x.com/bini_sheena"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "sheena.mamay",
+      "url": "https://www.facebook.com/sheena.mamay"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_sheena",
+      "url": "https://www.instagram.com/bini_sheena"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_sheena",
+      "url": "https://www.tiktok.com/@bini_sheena"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "a06523e535744fb9c48e22b931557c37",
+      "url": "https://weverse.io/bini/profile/a06523e535744fb9c48e22b931557c37"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": 3,
+  "name": "BINI Voting Team",
+  "description": "Official fanbase for voting and awards support",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "BINIVotingTeam",
+      "url": "https://www.x.com/@BINIVotingTeam"
+    }
+  ]
+}

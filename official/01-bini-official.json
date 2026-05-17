@@ -1,0 +1,57 @@
+{
+  "id": 0,
+  "name": "BINI Official",
+  "description": "Follow BINI across all official platforms",
+  "platforms": [
+    {
+      "platform": "Website",
+      "handle": "BINI_ph",
+      "url": "https://bini.global"
+    },
+    {
+      "platform": "Linktree",
+      "handle": "bini_official",
+      "url": "https://linktr.ee/bini_official"
+    },
+    {
+      "platform": "X",
+      "handle": "BINI_ph",
+      "url": "https://x.com/BINI_ph"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "BINIph.official",
+      "url": "https://www.facebook.com/BINIph.official"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_ph",
+      "url": "https://www.instagram.com/bini_ph"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "BINI",
+      "url": "https://weverse.io/bini/highlight"
+    },
+    {
+      "platform": "YouTube",
+      "handle": "biniph",
+      "url": "https://www.youtube.com/@biniph"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_ph",
+      "url": "https://www.tiktok.com/@bini_ph"
+    },
+    {
+      "platform": "Spotify",
+      "handle": "spotify:artist:7tNO3vJC9zlHy2IJOx34ga",
+      "url": "https://open.spotify.com/artist/7tNO3vJC9zlHy2IJOx34ga"
+    },
+    {
+      "platform": "Apple Music",
+      "handle": "bini:1542236646",
+      "url": "https://music.apple.com/us/artist/bini/1542236646"
+    }
+  ]
+}

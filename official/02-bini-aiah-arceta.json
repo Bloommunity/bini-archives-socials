@@ -1,0 +1,32 @@
+{
+  "id": 1,
+  "name": "BINI Aiah Arceta",
+  "description": "Follow BINI Aiah Arceta across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_aiah",
+      "url": "https://x.com/bini_aiah"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "aiaharceta.official",
+      "url": "https://www.facebook.com/aiaharceta.official"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_aiah",
+      "url": "https://www.instagram.com/bini_aiah"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_aiah",
+      "url": "https://www.tiktok.com/@bini_aiah"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "4736011e480367ac0eebd5ffee1614e1",
+      "url": "https://weverse.io/bini/profile/4736011e480367ac0eebd5ffee1614e1"
+    }
+  ]
+}

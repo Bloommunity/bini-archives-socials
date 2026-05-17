@@ -1,0 +1,27 @@
+{
+  "id": 1,
+  "name": "BLOOMS Philippines",
+  "description": "Official BLOOMS Philippines fanbase",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "TEAMBLOOMPH",
+      "url": "https://x.com/TEAMBLOOMPH"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "TEAMBLOOMPH",
+      "url": "https://www.facebook.com/TEAMBLOOMPH"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "TEAMBLOOMPH",
+      "url": "https://www.tiktok.com/@TEAMBLOOMPH"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "TEAMBLOOMPH",
+      "url": "https://www.instagram.com/TEAMBLOOMPH"
+    }
+  ]
+}

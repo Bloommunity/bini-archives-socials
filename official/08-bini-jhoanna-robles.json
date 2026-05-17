@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "name": "BINI Jhoanna Robles",
+  "description": "Follow BINI Jhoanna Robles across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_jhoanna",
+      "url": "https://x.com/bini_jhoanna"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "bini.jhoanna.robles.818204",
+      "url": "https://www.facebook.com/bini.jhoanna.robles.818204"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_jhoanna",
+      "url": "https://www.instagram.com/bini_jhoanna"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_jhoanna",
+      "url": "https://www.tiktok.com/@bini_jhoanna"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "0ce123d623f09427b9b088ebf8b14bc4",
+      "url": "https://weverse.io/bini/profile/0ce123d623f09427b9b088ebf8b14bc4"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": 5,
+  "name": "BINIBank",
+  "description": "Official BINI banking and fan engagement crew",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "binibank",
+      "url": "https://x.com/binibank"
+    }
+  ]
+}

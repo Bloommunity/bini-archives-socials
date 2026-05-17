@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "name": "BINI Colet Vergara",
+  "description": "Follow BINI Colet Vergara across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_colet",
+      "url": "https://x.com/bini_colet"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "nicolette.vergara.7",
+      "url": "https://www.facebook.com/nicolette.vergara.7"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_colet",
+      "url": "https://www.instagram.com/bini_colet"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_colet",
+      "url": "https://www.tiktok.com/@bini_colet"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "4736011e480367ac0eebd5ffee1614e1",
+      "url": "https://weverse.io/bini/profile/cf9ed66a7599008fa99c6245655124b5"
+    }
+  ]
+}

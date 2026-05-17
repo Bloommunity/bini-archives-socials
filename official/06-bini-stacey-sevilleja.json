@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "name": "BINI Stacey Sevilleja",
+  "description": "Follow BINI Stacey Sevilleja across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_stacey",
+      "url": "https://x.com/bini_stacey"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "Misstaceyaubrey",
+      "url": "https://www.facebook.com/Misstaceyaubrey"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_stacey",
+      "url": "https://www.instagram.com/bini_stacey"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_stacey",
+      "url": "https://www.tiktok.com/@bini_stacey"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "d7fa8528831ed50ab781146b1831e9aa",
+      "url": "https://weverse.io/bini/profile/d7fa8528831ed50ab781146b1831e9aa"
+    }
+  ]
+}

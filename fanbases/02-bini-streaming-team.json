@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "name": "BINI Streaming Team",
+  "description": "Official BINI Spotify and streaming support team",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "BINI_StreamTeam",
+      "url": "https://x.com/BINI_StreamTeam"
+    }
+  ]
+}

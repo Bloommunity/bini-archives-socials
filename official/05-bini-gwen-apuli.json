@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "name": "BINI Gwen Apuli",
+  "description": "Follow BINI Gwen Apuli across all official platforms",
+  "platforms": [
+    {
+      "platform": "X",
+      "handle": "bini_gwen",
+      "url": "https://x.com/bini_gwen"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "gweneth.apuli.1",
+      "url": "https://www.facebook.com/gweneth.apuli.1"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "bini_gwen",
+      "url": "https://www.instagram.com/bini_gwen"
+    },
+    {
+      "platform": "TikTok",
+      "handle": "bini_gwen",
+      "url": "https://www.tiktok.com/@bini_gwen"
+    },
+    {
+      "platform": "Weverse",
+      "handle": "76781ab6ff016125f43ddd04a50728d7",
+      "url": "https://weverse.io/bini/profile/76781ab6ff016125f43ddd04a50728d7"
+    }
+  ]
+}
